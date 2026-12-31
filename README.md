@@ -22,6 +22,7 @@ A professional AI-powered video editing skill for Claude / Claude Code. Analyze 
 11. Generates FFmpeg commands for video processing
 12. Creates professional editing workflows
 13. Explains how to recreate any uploaded reference video
+14. Creates animated map videos with mapcast — globe dives, country highlights, flag maps, old paper maps, data maps (GDP, population) in 16:9 / 9:16 / 1:1 / 4:5
 
 ## Installation
 
@@ -67,11 +68,13 @@ video-editing-pro/
 │   ├── alight-motion-guide.md# Alight Motion — keyframes, masking, presets
 │   ├── ffmpeg-guide.md       # FFmpeg commands — trim, crop, 9:16, subtitles
 │   ├── cinematic-effects.md  # Color grading recipes & effect settings
-│   └── reels-workflow.md     # Full Reels/Shorts production workflow
+│   ├── reels-workflow.md     # Full Reels/Shorts production workflow
+│   └── mapcast-guide.md      # Animated map videos — scenes, cameras, data maps
 └── examples/
     ├── video-analysis.md     # Example frame-by-frame analysis
     ├── editing-prompt.md      # Example prompts (EN / BN / HI)
-    └── reels-workflow.md     # Example 30s Reel plan with timeline
+    ├── reels-workflow.md     # Example 30s Reel plan with timeline
+    └── map-video.md          # Example map video — globe dive into Bangladesh
 ```
 
 ## How it works (progressive disclosure)
@@ -99,6 +102,11 @@ video-editing-pro/
 **FFmpeg**
 
 > "FFmpeg command dao — 16:9 video ke 9:16 Reels format e convert koro, 1080x1920, 30fps, bina re-encode quality loss e."
+
+**Map video**
+
+> "Globe theke Bangladesh e dive koro, flag style e, 9:16 Shorts er jonno."
+> (Globe dive into Bangladesh, flag style, for a 9:16 Short.)
 
 **Compare edits**
 

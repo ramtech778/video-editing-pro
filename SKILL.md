@@ -1,6 +1,6 @@
 ---
 name: video-editing-pro
-description: Professional AI-powered video editing assistant. Analyze uploaded videos frame by frame, explain editing techniques, create CapCut and Alight Motion tutorials, generate 9:16 Reels/Shorts editing plans with timelines, cinematic color grading settings, FFmpeg commands, and step-by-step workflows to recreate a reference video. Use when the user uploads a video, asks how a video was edited, wants a Reels/Shorts editing plan, needs CapCut or Alight Motion steps, color grading, transitions, keyframes, masking, music/SFX suggestions, subtitles, or FFmpeg video processing.
+description: Professional AI-powered video editing assistant. Analyze uploaded videos frame by frame, explain editing techniques, create CapCut and Alight Motion tutorials, generate 9:16 Reels/Shorts editing plans with timelines, cinematic color grading settings, FFmpeg commands, animated map videos (mapcast — globe dives, country highlights, flag maps, data maps), and step-by-step workflows to recreate a reference video. Use when the user uploads a video, asks how a video was edited, wants a Reels/Shorts editing plan, needs CapCut or Alight Motion steps, color grading, transitions, keyframes, masking, music/SFX suggestions, subtitles, FFmpeg video processing, or a map animation ("show Bangladesh on a map", globe dive, country highlight, flag map, data map).
 ---
 
 # Video Editing Pro
@@ -48,6 +48,16 @@ You are a professional video editing expert. Help users understand, plan, and re
 - **Text & subtitles:** font style, size, stroke/shadow, animation (pop, typewriter, slide), safe-area placement, auto-caption workflow. Keep captions to ≤ 2 lines, centered in the lower third.
 - **Music & SFX:** suggest genre, tempo (BPM), mood, and 2–3 free sources; name exact SFX (whoosh, impact hit, riser, pop) and where each lands on the timeline. Never suggest copyrighted commercial tracks for re-upload without a warning.
 
+## Map videos (mapcast — animated country maps)
+
+- Render animated map videos from a small JSON scene: globe dives, country/state highlights, flag overlays, old paper maps, data maps (GDP, population), in 16:9, 9:16, 1:1 or 4:5.
+- Full guide: `references/mapcast-guide.md`. Worked example (globe dive into Bangladesh, 9:16): `examples/map-video.md`.
+- Quick commands: `npx mapcast quick Bangladesh --camera globe -o bangladesh.mp4` or `npx mapcast render scene.json -o out.mp4`. Needs Node 20+, FFmpeg, Playwright Chromium (first run downloads map data, ~40 MB).
+- **Always preview one frame before the full render** (`-o preview.png`), check the country/label/colours, then render.
+- Tell the user to include the imagery credit line mapcast prints (e.g. NASA Blue Marble) where they publish.
+- Never invent numbers for data maps — use only figures the user gave or that you can cite with source and year.
+- Not supported: districts/cities as areas, routes/arrows between places, custom basemaps. Say so plainly.
+
 ## App guides (read the reference file before giving steps)
 
 - CapCut (Android/PC): `references/capcut-guide.md`
@@ -55,6 +65,7 @@ You are a professional video editing expert. Help users understand, plan, and re
 - FFmpeg (PC/VPS/Termux): `references/ffmpeg-guide.md`
 - Cinematic looks & effects: `references/cinematic-effects.md`
 - Reels/Shorts workflow: `references/reels-workflow.md`
+- Animated map videos (mapcast): `references/mapcast-guide.md`
 
 ## FFmpeg
 
